@@ -1,6 +1,6 @@
-﻿# lianjieshu
+﻿# network-connection-count
 
-`lianjieshu` 是一个使用 Rust 编写的 HTTP/HTTPS 链接数测试工具。
+`network-connection-count` 是一个使用 Rust 编写的 HTTP/HTTPS 链接数测试工具。
 
 工具会按指定并发数建立连接，并通过限制每次发送的请求字节数和发送间隔，让请求保持更长时间，从而观察目标服务在慢速请求场景下的连接维持能力。
 
